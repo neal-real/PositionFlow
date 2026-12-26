@@ -7,7 +7,8 @@ using EFT;
 using HarmonyLib;
 using UnityEngine;
 
-[BepInPlugin("local.spt5.positionflow","PositionFlow","0.1.4")]
+[BepInPlugin("local.spt5.positionflow","Neal-PositionFlow","0.1.5")]
+[BepInDependency("com.sptushonka.core", BepInDependency.DependencyFlags.HardDependency)]
 public sealed partial class PositionFlow:BasePlugin
 {
     static ManualLogSource log;
